@@ -15,3 +15,6 @@ Figured it out, syntax is:
 or if you need specific branch, use:
 "PackageName": "https://YourGitHost.com/UserName/RepoName.git#BranchName",
 
+## Introduction & FAQ
+- https://forum.unity.com/threads/unity-package-manager-introduction-faq.528142/
+
