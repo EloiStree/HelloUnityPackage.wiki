@@ -18,7 +18,7 @@ or if you need specific branch, use:
 ## Introduction & FAQ
 - https://forum.unity.com/threads/unity-package-manager-introduction-faq.528142/
 
-
+![](https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/Images/PackageManagerUI-PackageStructure.png)
 
 
 https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html#PackManManifestsPackage
