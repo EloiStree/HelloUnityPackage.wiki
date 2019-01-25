@@ -1,4 +1,17 @@
 Welcome to the 2019_01_25_HelloUnityPackageToolbox wiki!
 ---------------- 
 # Daft: taking note
-- https://blogs.unity3d.com/2018/05/04/project-management-is-evolving-unity-package-manager-overview/
+Manual: https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html   
+Blog: https://blogs.unity3d.com/2018/05/04/project-management-is-evolving-unity-package-manager-overview/   
+Manifest: https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html#PackManManifestsPackage
+## Using GitHub
+- Forum https://forum.unity.com/forums/package-manager.150/
+  -  GitHub: https://forum.unity.com/threads/git-support-on-package-manager.573673/
+
+
+> [Rizy](https://forum.unity.com/threads/git-support-on-package-manager.573673/#post-3817891)
+Figured it out, syntax is:
+"PackageName": "https://YourGitHost.com/UserName/RepoName.git",
+or if you need specific branch, use:
+"PackageName": "https://YourGitHost.com/UserName/RepoName.git#BranchName",
+
