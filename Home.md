@@ -24,7 +24,7 @@ or if you need specific branch, use:
 https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html#PackManManifestsPackage
 
   
-``` cs  
+``` json
 {
     "name": "com.unity.package-4",
     "displayName": "Package Number 4",
