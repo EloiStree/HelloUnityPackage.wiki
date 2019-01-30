@@ -22,7 +22,9 @@ or if you need specific branch, use:
 
 
 https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html#PackManManifestsPackage
-''' cs
+
+  
+``` cs  
 {
     "name": "com.unity.package-4",
     "displayName": "Package Number 4",
@@ -36,5 +38,5 @@ https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.
         "com.unity.package-2": "2.0.0",
         "com.unity.package-3": "3.0.0"
     }
-}
-'''
+}  
+```  
