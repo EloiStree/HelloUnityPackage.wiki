@@ -2,6 +2,8 @@ Welcome to the 2019_01_25_HelloUnityPackageToolbox wiki!
 ---------------- 
 # Daft: taking note
 Manual: https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html   
+- https://docs.unity3d.com/2020.2/Documentation/Manual/upm-concepts.html
+- UI doc: https://docs.unity3d.com/2020.2/Documentation/Manual/upm-ui-details.html
 Blog: https://blogs.unity3d.com/2018/05/04/project-management-is-evolving-unity-package-manager-overview/   
 Manifest: https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.html#PackManManifestsPackage
 ## Using GitHub
@@ -40,3 +42,19 @@ https://docs.unity3d.com/Packages/com.unity.package-manager-ui@1.8/manual/index.
     }
 }  
 ```  
+
+
+---------------------
+## Draft note
+- access asset in package by script: https://docs.unity3d.com/2020.2/Documentation/Manual/upm-assets.html
+- Dependencies: https://docs.unity3d.com/2020.2/Documentation/Manual/upm-embed.html
+- Git Install doc: https://git-scm.com/
+- Access protocole: https://docs.unity3d.com/2020.2/Documentation/Manual/upm-git.html
+- If you want you own Package Manager server: https://docs.unity3d.com/2020.2/Documentation/Manual/upm-scoped.html
+
+dd
+- Create your package: https://docs.unity3d.com/2020.2/Documentation/Manual/CustomPackages.html
+  - 
+- Test Package: https://docs.unity3d.com/2020.2/Documentation/Manual/cus-tests.html
+- Inside mansifest and package: https://docs.unity3d.com/2020.2/Documentation/Manual/upm-manifestPkg.html
+- Versioning nomenclature documentation: https://docs.unity3d.com/2020.2/Documentation/Manual/upm-semver.html
