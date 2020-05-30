@@ -17,9 +17,6 @@ It is an amazing tool that allow you to work with people without having to work 
 |Branch | Synchronized|
 |:---: | :---:|
 |![Team work example](https://www.nobledesktop.com/image/classExamples/git/branches.png)|![](https://docplayer.org/docs-images/26/7366070/images/2-0.png)
-|
-
-
 
 
 
@@ -43,7 +40,7 @@ You have a local version that is on your computer(s) and a online version store 
 - You provider is down. Use the backup on your computer
 - If the world is on fire 🌎+🔥, use any local version on one of your harddrive or computer backup. Push your save on the new Lord Commander server to be sure. And you are save again 😎. 
 
-### Branch: Manage the public and in development of your work
+### Branch: Manage the public and in development state of your work
 You can work in team, you can back-up for eternity.  
 But you can also manage the state of your project.  
 That what we can in professionnal industry a project workflow.
