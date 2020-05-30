@@ -47,6 +47,7 @@ Let's take a project where 🦨 & 🦄 works together.
 They decided to store the project on the server 🛰 of a provider to works from remote distance. Damn virus 🦠.
 |🦨 | 🦄 | 🛰 | CMD | Description|
 |:---: | :---: | :---: | :---: | :---:|
+| |  |  |  |  |
 | |  |  |  | **Start with project set** |
 |🔴🟡 |  |  |  | 🦨 Created some files |
 |🔴🟡 | 🟢 |   |  | 🦄 Created one file|
@@ -55,11 +56,13 @@ They decided to store the project on the server 🛰 of a provider to works from
 |🔴🟡🟣 | 🟢 |   | 🦨 git add "🟣" | 🦨 Add the modification to the next saveguard|
 |🔴🟡🟣 | 🟢 |    | 🦨 git commit -m "Nice work. I worked on 🔴🟡. 🟣 for the moment. 🟣 is not stable but I will correct it soon." | 🦨 Decided to make a save call a 'commit' of the current project state with a description for the log explaining what he did.|
 |🔴🟡🟣 | 🟢 |   | 🦄 git add . | 🦄 Add last modification|
+| |  |  |  |  |
 | |  |  |  | **Start to push online** |
 |🔴🟡🟣 | 🟢 |   | 🦄 git commit -m "dqfj" | 🦄 Save on her computer, her work with the comment "dqfj"...   🚨That lazy, f**king licorn.  Don't be lazy|
 |🔴🟡🟣 | 🟢 |   | 🦨 git pull | It is 16H,🦨Check if the team has push some new work|
 |🔴🟡🟣 | 🟢 | 🔴🟡🟣 | 🦨 git push | 🦨 No update, so he can push his work.|
 |🔴🟡🟣 | 🟢 | 🔴🟡🟣  | 🦄 git push | It is 17H, 🦄 is in a hurry and push her save on the server.   🔥🚨🦄 Need to watch the tutorial because you must check first if some one push some update first.  🛰 Send a message:"Update your project first" |
+| |  |  |  |  |
 | |  |  |  | **Start to synch on college works** |
 |🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 | 🦄 git pull | 🦄 Ask for the work of the team.|
 |🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 | 🦄 👀 | 🦄 Take a look that there are not conflict and her work fit well with the work of 🦨|
