@@ -55,18 +55,20 @@ They decided to store the project on the server 🛰 of a provider to works from
 |🔴🟡🟣 | 🟢 |   | 🦨 git add "🟣" | 🦨 Add the modification to the next saveguard|
 |🔴🟡🟣 | 🟢 |    | 🦨 git commit -m "Nice work. I worked on 🔴🟡. 🟣 for the moment. 🟣 is not stable but I will correct it soon." | 🦨 Decided to make a save call a 'commit' of the current project state with a description for the log explaining what he did.|
 |🔴🟡🟣 | 🟢 |   | 🦄 git add . | 🦄 Add last modification|
-| |  |  |  | **Start to push onlie** |
+| |  |  |  | **Start to push online** |
 |🔴🟡🟣 | 🟢 |   | 🦄 git commit -m "dqfj" | 🦄 Save on her computer, her work with the comment "dqfj"...   🚨That lazy, f**king licorn.  Don't be lazy|
 |🔴🟡🟣 | 🟢 |   | 🦨 git pull | It is 16H,🦨Check if the team has push some new work|
 |🔴🟡🟣 | 🟢 | 🔴🟡🟣 | 🦨 git push | 🦨 No update, so he can push his work.|
 |🔴🟡🟣 | 🟢 | 🔴🟡🟣  | 🦄 git push | It is 17H, 🦄 is in a hurry and push her save on the server.   🔥🚨🦄 Need to watch the tutorial because you must check first if some one push some update first.  🛰 Send a message:"Update your project first" |
+| |  |  |  | **Start to synch on college works** |
 |🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 | 🦄 git pull | 🦄 Ask for the work of the team.|
 |🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 | 🦄 👀 | 🦄 Take a look that there are not conflict and her work fit well with the work of 🦨|
 |🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 | 🦄 👀 | 🦄 She realized that maybe green is not the best color for the project and change. 🦨|
 |🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 | 🦄 git commit -a -m "Ok, I realize that green is not the best color, I switch to black." | 🦄 Is in a hurry, so she used '-a -m' to write faster the commands to save her work localy.|
 |🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 | 🦄 git pull | 🦄 check that 🦨. Did not save on the server while he was correcting the color|
 |🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ | 🦄 git push |🦄 save the project on the server and run to buy a 🍦 outside because it is 17h30 |
-| |  |  | | |
+| |  |  |  |  |
+| |  |  |  | **Following day** |
 |🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ | 🦄 git pull | It is 8h am, 🦄 arrive at work and start the project. She pull to check that 🦨. Did not spend the night creating new stuffs. 🛰 Send message: "You are up-to-date. Nice day to you" |
 |🔴🟡🟣🟤🟤 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |  | It is 9h am,🦨 start to work in a hurry on the new idea he has. |
 |🔴🟡🟣🟤🟤,⚫ | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |  git fetch |It is 10h am, 🦨 want to know if 🦄 added cool color but don't want them now.  |
