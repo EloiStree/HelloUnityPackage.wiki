@@ -52,11 +52,11 @@ You have a local version that is on your computer(s) and a online version store 
 ### Branch: Manage the public and in development state of your work
 You can work in team, you can back-up for eternity.  
 But you can also manage the state of your project.  
-That what we can in professionnal industry a project workflow.
+That what we call in professionnal industry a project workflow.
 
 
 Relax... You don't need that level of complexity 😅  
-But when you will git will be there for you.
+But when you will, git will be there for you.
 
 
 ![Workflow](https://nvie.com/img/git-model@2x.png)
@@ -66,37 +66,37 @@ But when you will git will be there for you.
 
 Let's take a project where 🦨 & 🦄 works together.
 They decided to store the project on the server 🛰 of a provider to works from remote distance. Damn virus 🦠.
-|🦨 | 🦄 | 🛰 | CMD | Description|
-|:---: | :---: | :---: | :---: | :---:|
-| |  |  |  |  |
-| |  |  |  | **Start with project set** |
-|🔴🟡 |  |  |  | 🦨 Created some files |
-|🔴🟡 | 🟢 |   |  | 🦄 Created one file|
-|🔴🟡 | 🟢 |   | 🦨 git add . | 🦨  Add the modification to the next saveguard |
-|🔴🟡🟣 |  |  |  | 🦨 Created a new file |
-|🔴🟡🟣 | 🟢 |   | 🦨 git add "🟣" | 🦨 Add the modification to the next saveguard|
-|🔴🟡🟣 | 🟢 |    | 🦨 git commit -m "Nice work. I worked on 🔴🟡. 🟣 for the moment. 🟣 is not stable but I will correct it soon." | 🦨 Decided to make a save call a 'commit' of the current project state with a description for the log explaining what he did.|
-|🔴🟡🟣 | 🟢 |   | 🦄 git add . | 🦄 Add last modification|
-|🔴🟡🟣 | 🟢 |   | 🦄 git commit -m "dqfj" | 🦄 Save on her computer, her work with the comment "dqfj"...   🚨That lazy, f**king licorn.  Don't be lazy|
-| |  |  |  |  |
-| |  |  |  | **Start to push online** |
-|🔴🟡🟣 | 🟢 |   | 🦨 git pull | It is 16H,🦨Check if the team has push some new work|
-|🔴🟡🟣 | 🟢 | 🔴🟡🟣 | 🦨 git push | 🦨 No update, so he can push his work.|
-|🔴🟡🟣 | 🟢 | 🔴🟡🟣  | 🦄 git push | It is 17H, 🦄 is in a hurry and push her save on the server.   🔥🚨🦄 Need to watch the tutorial because you must check first if some one push some update first.  🛰 Send a message:"Update your project first" |
+|🦨 | 🦄 | 🛰 | GUI | CMD | Description|
+|:---: | :---: | :---: | :---: | :---: | :---:|
+| |  |  ||  |  |
+| |  |  ||  | **Start with project set** |
+|🔴🟡 |  |  ||  | 🦨 Created some files |
+|🔴🟡 | 🟢 |   ||  | 🦄 Created one file|
+|🔴🟡 | 🟢 |   |Stage| 🦨 git add . | 🦨  Add the modification to the next saveguard |
+|🔴🟡🟣 |  |  ||  | 🦨 Created a new file |
+|🔴🟡🟣 | 🟢 |   |Stage| 🦨 git add "🟣" | 🦨 Add the modification to the next saveguard|
+|🔴🟡🟣 | 🟢 |    |Commit| 🦨 git commit -m "Nice work. I worked on 🔴🟡. 🟣 for the moment. 🟣 is not stable but I will correct it soon." | 🦨 Decided to make a save call a 'commit' of the current project state with a description for the log explaining what he did.|
+|🔴🟡🟣 | 🟢 |   |Stage| 🦄 git add . | 🦄 Add last modification|
+|🔴🟡🟣 | 🟢 |   |Commit| 🦄 git commit -m "dqfj" | 🦄 Save on her computer, her work with the comment "dqfj"...   🚨That lazy, f**king licorn.  Don't be lazy|
+| |  |  |  ||  |
+| |  |  |  || **Start to push online** |
+|🔴🟡🟣 | 🟢 |   |Pull| 🦨 git pull | It is 16H,🦨Check if the team has push some new work|
+|🔴🟡🟣 | 🟢 | 🔴🟡🟣 |Push| 🦨 git push | 🦨 No update, so he can push his work.|
+|🔴🟡🟣 | 🟢 | 🔴🟡🟣  | Push|🦄 git push | It is 17H, 🦄 is in a hurry and push her save on the server.   🔥🚨🦄 Need to watch the tutorial because you must check first if some one push some update first.  🛰 Send a message:"Update your project first" |
 | |  |  |  |  |
 | |  |  |  | **Start to synch on college works** |
-|🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 | 🦄 git pull | 🦄 Ask for the work of the team.|
-|🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 | 🦄 👀 | 🦄 Take a look that there are not conflict and her work fit well with the work of 🦨|
-|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 | 🦄 👀 | 🦄 She realized that maybe green is not the best color for the project and change. 🦨|
-|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 | 🦄 git commit -a -m "Ok, I realize that green is not the best color, I switch to black." | 🦄 Is in a hurry, so she used '-a -m' to write faster the commands to save her work localy.|
-|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 | 🦄 git pull | 🦄 check that 🦨. Did not save on the server while he was correcting the color|
-|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ | 🦄 git push |🦄 save the project on the server and run to buy a 🍦 outside because it is 17h30 |
+|🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 |Pull| 🦄 git pull | 🦄 Ask for the work of the team.|
+|🔴🟡🟣 | 🔴🟡🟣🟢 | 🔴🟡🟣 || 🦄 👀 | 🦄 Take a look that there are not conflict and her work fit well with the work of 🦨|
+|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 || 🦄 👀 | 🦄 She realized that maybe green is not the best color for the project and change. 🦨|
+|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 |Commit| 🦄 git commit -a -m "Ok, I realize that green is not the best color, I switch to black." | 🦄 Is in a hurry, so she used '-a -m' to write faster the commands to save her work localy.|
+|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣 |Pull| 🦄 git pull | 🦄 check that 🦨. Did not save on the server while he was correcting the color|
+|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |Push| 🦄 git push |🦄 save the project on the server and run to buy a 🍦 outside because it is 17h30 |
 | |  |  |  |  |
 | |  |  |  | **Following day** |
-|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ | 🦄 git pull | It is 8h am, 🦄 arrive at work and start the project. She pull to check that 🦨. Did not spend the night creating new stuffs. 🛰 Send message: "You are up-to-date. Nice day to you" |
-|🔴🟡🟣🟤🟤 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |  | It is 9h am,🦨 start to work in a hurry on the new idea he has. |
-|🔴🟡🟣🟤🟤,⚫ | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |  git fetch |It is 10h am, 🦨 want to know if 🦄 added cool color but don't want them now.  |
-|🔴🟡🟣🟤🟤⚫ | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |  git pull |🦨 like the ⚫ and want to be updated. So he pull the work of 🦄 on his computer |
+|🔴🟡🟣 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |Pull| 🦄 git pull | It is 8h am, 🦄 arrive at work and start the project. She pull to check that 🦨. Did not spend the night creating new stuffs. 🛰 Send message: "You are up-to-date. Nice day to you" |
+|🔴🟡🟣🟤🟤 | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ ||  | It is 9h am,🦨 start to work in a hurry on the new idea he has. |
+|🔴🟡🟣🟤🟤,⚫ | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |Fetch|  git fetch |It is 10h am, 🦨 want to know if 🦄 added cool color but don't want them now.  |
+|🔴🟡🟣🟤🟤⚫ | 🔴🟡🟣⚫ | 🔴🟡🟣⚫ |Pull|  git pull |🦨 like the ⚫ and want to be updated. So he pull the work of 🦄 on his computer |
 
 Ta da, that is the classic way to work with Git.
 There are plenty of scenario to learn:
@@ -130,19 +130,19 @@ He will also 👀 on you and consider your like a ☢ DANGER ☣ that need to be
 #### Conflict
 
 What would happens if
-|🦨 | 🦄 | 🛰 | CMD | Description|
-|:---: | :---: | :---: | :---: | :---:|
-|🔴🟡⚫ |🔴🟡⚫  | 🔴🟡⚫ |  | |
+|🦨 | 🦄 | 🛰 |GUI| CMD | Description|
+|:---: | :---: | :---:| :---: | :---: | :---:|
+|🔴🟡⚫ |🔴🟡⚫  | 🔴🟡⚫ ||  | |
 | |  |  |  | **Scenario of a conflict** |
-|🔴🟡⚫ |🔴🟡⚫<🟢 |  🔴🟡⚫ |  | 🦄 Don't like black, it would be better in green.|
-|🔴🟡⚫<🔵 | 🔴🟡⚫<🟢 | 🔴🟡⚫  |  |🦨 Don't like black, it would be better in blue.
-|🔴🟡⚫<🔵 |🔴🟡🟢 |  🔴🟡⚫ | git commit -a -m "..." | 🦄 Save black as green.|
-|🔴🟡🔵 | 🔴🟡🟢 | 🔴🟡⚫  |git commit -a -m "..."  |🦨 Save black as blue
+|🔴🟡⚫ |🔴🟡⚫<🟢 |  🔴🟡⚫ ||  | 🦄 Don't like black, it would be better in green.|
+|🔴🟡⚫<🔵 | 🔴🟡⚫<🟢 | 🔴🟡⚫  ||  |🦨 Don't like black, it would be better in blue.
+|🔴🟡⚫<🔵 |🔴🟡🟢 |  🔴🟡⚫ |Commit| git commit -a -m "..." | 🦄 Save black as green.|
+|🔴🟡🔵 | 🔴🟡🟢 | 🔴🟡⚫  |Commit|git commit -a -m "..."  |🦨 Save black as blue
 | |  |  |  |  |
 | |  |  |  | **The conflict is created who will carry the blame?** |
-|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡⚫  | git pull | 🦄 Check for team change. The project did not change sine last time.|
-|🔴🟡🔵 |🔴🟡🟢 |  🔴🟡🟢 | git push | 🦄 Push her change|
-|🔴🟡 , 🔵⚠🟢 |🔴🟡🟢 | 🔴🟡🟢  | git pull | 🦨 Check for team change|
+|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡⚫  |Pull| git pull | 🦄 Check for team change. The project did not change sine last time.|
+|🔴🟡🔵 |🔴🟡🟢 |  🔴🟡🟢 |Push| git push | 🦄 Push her change|
+|🔴🟡 , 🔵⚠🟢 |🔴🟡🟢 | 🔴🟡🟢  |Pull| git pull | 🦨 Check for team change|
 
 Ok, so that a **conflict** '⚠'.
 
@@ -175,20 +175,20 @@ So if he choose her work, he can replace by:
 //Some file lines in behind
 ```
 So what next ? How does 🦨 will fix the conflict ?
-|🦨 | 🦄 | 🛰 | CMD | Description|
-|:---: | :---: | :---: | :---: | :---:|
+|🦨 | 🦄 | 🛰 | GUI| CMD | Description|
+|:---: | :---: | :---:| :---: | :---: | :---:|
 | |  |  |  |  |
 | |  |  |  | **🦨 Will have to fix it** |
-|🔴🟡 , 🔵⚠🟢 |🔴🟡🟢 | 🔴🟡🟢  | git pull | 🦨 Check for team change|
-|🔴🟡 , 🔵 |🔴🟡🟢 | 🔴🟡🟢  || 🦨 Choose his color |
-|🔴🟡 , 🔵 |🔴🟡🟢 | 🔴🟡🟢  |git add .| 🦨 Add the modification to the next save/commit |
-|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🟢  |git commit -m "Took 🔵 because reasons: ..."| 🦨 Save and explain in a short sentence why he use his work on the last save. To solve a conflict. |
+|🔴🟡 , 🔵⚠🟢 |🔴🟡🟢 | 🔴🟡🟢  |Pull| git pull | 🦨 Check for team change|
+|🔴🟡 , 🔵 |🔴🟡🟢 | 🔴🟡🟢  ||| 🦨 Choose his color |
+|🔴🟡 , 🔵 |🔴🟡🟢 | 🔴🟡🟢  |Stage|git add .| 🦨 Add the modification to the next save/commit |
+|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🟢  |Commit|git commit -m "Took 🔵 because reasons: ..."| 🦨 Save and explain in a short sentence why he use his work on the last save. To solve a conflict. |
 | |  |  |  | **It is fixed, time to push & communicate** |
-|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🟢  |git pull | 🦨 Check for update | |
-|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |git push | 🦨 Push the save on 🛰  |
-|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |✉🦄 "We had a conflict I change the color based on the specification of the project. Contact me if that a problem." | 🦨 In case that important, he just notify 🦄 that he change a commun resource.   |
-|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |🛰 Log 👀🦄  | 🦄 Did not check here mail, but she see that 🦨 push a modification on the server log.   |
-|🔴🟡🔵 |🔴🟡🔵 | 🔴🟡🔵  | git pull | 🦄 Code is stable. And she agrees. So she decide to take the update.  |
+|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🟢  |Pull|git pull | 🦨 Check for update | |
+|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |Push|git push | 🦨 Push the save on 🛰  |
+|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  ||✉🦄 "We had a conflict I change the color based on the specification of the project. Contact me if that a problem." | 🦨 In case that important, he just notify 🦄 that he change a commun resource.   |
+|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |Fetch|🛰 Log 👀🦄  | 🦄 Did not check here mail, but she see that 🦨 push a modification on the server log.   |
+|🔴🟡🔵 |🔴🟡🔵 | 🔴🟡🔵  |Pull| git pull | 🦄 Code is stable. And she agrees. So she decide to take the update.  |
 
 So now the project is not the same anymore! It changed.
 Let's warn the team of that.
@@ -348,7 +348,8 @@ It should look like this
     "com.unity.collab-proxy": "1.2.16",
     "com.unity.ide.rider": "1.1.4",
     ...
-}}
+    }
+}
   
 ```
 
