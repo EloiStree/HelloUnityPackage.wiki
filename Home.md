@@ -18,6 +18,15 @@ It is an amazing tool that allow you to work with people without having to work 
 |:---: | :---:|
 |![Team work example](https://www.nobledesktop.com/image/classExamples/git/branches.png)|![](https://docplayer.org/docs-images/26/7366070/images/2-0.png)
 
+When you use graphic interface, it looks like this.
+![Source Tree example](https://www.sourcetreeapp.com/dam/jcr:580c367b-c240-453d-aa18-c7ced44324f9/hero-mac-screenshot.png?cdnVersion=1044)
+You have information on:
+- Who did: what, When, how?
+- Are they working on development or production?
+- Are their feature ready or not?  
+  
+All that without having to talk to them 😎!
+
 
 
 [![Linus Talk about git Creation](http://img.youtube.com/vi/o8NPllzkFhE/maxresdefault.jpg)](https://youtu.be/o8NPllzkFhE?t=433)           
