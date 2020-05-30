@@ -16,16 +16,15 @@ Oooh boy, I hope you know what is Git.
 It is an amazing tool that allow you to work with people without having to work with them 😋. You can even work with yourself of the past and create gift for your future self! 
 
 
+
+
 [![Linus Talk about git Creation](http://img.youtube.com/vi/o8NPllzkFhE/maxresdefault.jpg)](https://youtu.be/o8NPllzkFhE?t=433)           
 
 [Linus Torvalds: Linux, Opensource & Git](https://youtu.be/o8NPllzkFhE?t=433)  - [#GoodJokeHere](https://youtu.be/o8NPllzkFhE?t=541)  
 
-#### Gource: Good demonstration of that
-A good visualizater of that teamworks effect of git is Gource.  
-[![Youtube Video](http://img.youtube.com/vi/5iFnzr73XXk/maxresdefault.jpg)](https://youtu.be/5iFnzr73XXk)   
-[1991](https://youtu.be/5iFnzr73XXk) [5:50](https://youtu.be/5iFnzr73XXk?t=361) [13:30](https://youtu.be/5iFnzr73XXk?t=785) [33:30](https://youtu.be/5iFnzr73XXk?t=2022) [1:16:30](https://youtu.be/5iFnzr73XXk?t=4593) [2015](https://youtu.be/5iFnzr73XXk?t=6471)
-- Gource:   [Minecraft](https://youtu.be/zRjTyRly5WA?t=77) - [PHP](https://www.youtube.com/watch?v=pYjs4DSxgbU) - [Blender](https://youtu.be/FS9fHj-i4Z8?t=1) - [GitCoin](https://youtu.be/DjYbsq3FXfM)  
-[Want to creat your own ? ](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/21)
+### Branch History preview
+WIP - Add history group demo.
+
 
 #### Back-Up: You will never lose your files anymore
 
@@ -48,6 +47,7 @@ Let's take a project where 🦨 & 🦄 works together.
 They decided to store the project on the server 🛰 of a provider to works from remote distance. Damn virus 🦠.
 |🦨 | 🦄 | 🛰 | CMD | Description|
 |:---: | :---: | :---: | :---: | :---:|
+| |  |  |  | **Start with project set** |
 |🔴🟡 |  |  |  | 🦨 Created some files |
 |🔴🟡 | 🟢 |   |  | 🦄 Created one file|
 |🔴🟡 | 🟢 |   | 🦨 git add . | 🦨  Add the modification to the next saveguard |
@@ -55,6 +55,7 @@ They decided to store the project on the server 🛰 of a provider to works from
 |🔴🟡🟣 | 🟢 |   | 🦨 git add "🟣" | 🦨 Add the modification to the next saveguard|
 |🔴🟡🟣 | 🟢 |    | 🦨 git commit -m "Nice work. I worked on 🔴🟡. 🟣 for the moment. 🟣 is not stable but I will correct it soon." | 🦨 Decided to make a save call a 'commit' of the current project state with a description for the log explaining what he did.|
 |🔴🟡🟣 | 🟢 |   | 🦄 git add . | 🦄 Add last modification|
+| |  |  |  | **Start to push onlie** |
 |🔴🟡🟣 | 🟢 |   | 🦄 git commit -m "dqfj" | 🦄 Save on her computer, her work with the comment "dqfj"...   🚨That lazy, f**king licorn.  Don't be lazy|
 |🔴🟡🟣 | 🟢 |   | 🦨 git pull | It is 16H,🦨Check if the team has push some new work|
 |🔴🟡🟣 | 🟢 | 🔴🟡🟣 | 🦨 git push | 🦨 No update, so he can push his work.|
@@ -390,6 +391,7 @@ So now if you go back to your Unity project, you should have a new folder with t
 2. Copy past the following code:
 ```
 
+
 ```
 You can find more information on this file here:   
 ["what is the full format of package.json possibility ?"](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/7)
@@ -397,8 +399,21 @@ You can find more information on this file here:
 
 
 
+---------------------------
+#### Gource: Good demonstration of that
+A good visualizater of that teamworks effect of git is Gource.  
+[![Youtube Video](http://img.youtube.com/vi/5iFnzr73XXk/maxresdefault.jpg)](https://youtu.be/5iFnzr73XXk)   
+[1991](https://youtu.be/5iFnzr73XXk) [5:50](https://youtu.be/5iFnzr73XXk?t=361) [13:30](https://youtu.be/5iFnzr73XXk?t=785) [33:30](https://youtu.be/5iFnzr73XXk?t=2022) [1:16:30](https://youtu.be/5iFnzr73XXk?t=4593) [2015](https://youtu.be/5iFnzr73XXk?t=6471)
+- Gource:   [Minecraft](https://youtu.be/zRjTyRly5WA?t=77) - [PHP](https://www.youtube.com/watch?v=pYjs4DSxgbU) - [Blender](https://youtu.be/FS9fHj-i4Z8?t=1) - [GitCoin](https://youtu.be/DjYbsq3FXfM)  
+[Want to creat your own ? ](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/21)
 
 
+
+-------------------------
+# Vincent feedback
+- un peu trop charger
+- un peu long 
+- resort pas assez bien niveau de push
 --------------------------
 # Draft
 
