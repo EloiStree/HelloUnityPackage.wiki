@@ -14,6 +14,11 @@ If you look for more detailed information, you can look here:
 Oooh boy, I hope you know what is Git. 
 #### Step: Git what ?
 It is an amazing tool that allow you to work with people without having to work with them 😋. You can even work with yourself of the past and create gift for your future self! 
+|Branch | Synchronized|
+|:---: | :---:|
+|![Team work example](https://www.nobledesktop.com/image/classExamples/git/branches.png)|![](https://docplayer.org/docs-images/26/7366070/images/2-0.png)
+|
+
 
 
 
@@ -22,8 +27,6 @@ It is an amazing tool that allow you to work with people without having to work 
 
 [Linus Torvalds: Linux, Opensource & Git](https://youtu.be/o8NPllzkFhE?t=433)  - [#GoodJokeHere](https://youtu.be/o8NPllzkFhE?t=541)  
 
-### Branch History preview
-WIP - Add history group demo.
 
 
 #### Back-Up: You will never lose your files anymore
@@ -40,8 +43,20 @@ You have a local version that is on your computer(s) and a online version store 
 - You provider is down. Use the backup on your computer
 - If the world is on fire 🌎+🔥, use any local version on one of your harddrive or computer backup. Push your save on the new Lord Commander server to be sure. And you are save again 😎. 
 
+### Branch: Manage the public and in development of your work
+You can work in team, you can back-up for eternity.  
+But you can also manage the state of your project.  
+That what we can in professionnal industry a project workflow.
 
-#### Ok but how does it work ?
+
+Relax... You don't need that level of complexity 😅  
+But when you will git will be there for you.
+
+
+![Workflow](https://nvie.com/img/git-model@2x.png)
+
+
+#### Ok but how does git work ?
 
 Let's take a project where 🦨 & 🦄 works together.
 They decided to store the project on the server 🛰 of a provider to works from remote distance. Damn virus 🦠.
@@ -56,9 +71,9 @@ They decided to store the project on the server 🛰 of a provider to works from
 |🔴🟡🟣 | 🟢 |   | 🦨 git add "🟣" | 🦨 Add the modification to the next saveguard|
 |🔴🟡🟣 | 🟢 |    | 🦨 git commit -m "Nice work. I worked on 🔴🟡. 🟣 for the moment. 🟣 is not stable but I will correct it soon." | 🦨 Decided to make a save call a 'commit' of the current project state with a description for the log explaining what he did.|
 |🔴🟡🟣 | 🟢 |   | 🦄 git add . | 🦄 Add last modification|
+|🔴🟡🟣 | 🟢 |   | 🦄 git commit -m "dqfj" | 🦄 Save on her computer, her work with the comment "dqfj"...   🚨That lazy, f**king licorn.  Don't be lazy|
 | |  |  |  |  |
 | |  |  |  | **Start to push online** |
-|🔴🟡🟣 | 🟢 |   | 🦄 git commit -m "dqfj" | 🦄 Save on her computer, her work with the comment "dqfj"...   🚨That lazy, f**king licorn.  Don't be lazy|
 |🔴🟡🟣 | 🟢 |   | 🦨 git pull | It is 16H,🦨Check if the team has push some new work|
 |🔴🟡🟣 | 🟢 | 🔴🟡🟣 | 🦨 git push | 🦨 No update, so he can push his work.|
 |🔴🟡🟣 | 🟢 | 🔴🟡🟣  | 🦄 git push | It is 17H, 🦄 is in a hurry and push her save on the server.   🔥🚨🦄 Need to watch the tutorial because you must check first if some one push some update first.  🛰 Send a message:"Update your project first" |
@@ -112,10 +127,13 @@ What would happens if
 |🦨 | 🦄 | 🛰 | CMD | Description|
 |:---: | :---: | :---: | :---: | :---:|
 |🔴🟡⚫ |🔴🟡⚫  | 🔴🟡⚫ |  | |
+| |  |  |  | **Scenario of a conflict** |
 |🔴🟡⚫ |🔴🟡⚫<🟢 |  🔴🟡⚫ |  | 🦄 Don't like black, it would be better in green.|
 |🔴🟡⚫<🔵 | 🔴🟡⚫<🟢 | 🔴🟡⚫  |  |🦨 Don't like black, it would be better in blue.
 |🔴🟡⚫<🔵 |🔴🟡🟢 |  🔴🟡⚫ | git commit -a -m "..." | 🦄 Save black as green.|
 |🔴🟡🔵 | 🔴🟡🟢 | 🔴🟡⚫  |git commit -a -m "..."  |🦨 Save black as blue
+| |  |  |  |  |
+| |  |  |  | **The conflict is created who will carry the blame?** |
 |🔴🟡🔵 |🔴🟡🟢 | 🔴🟡⚫  | git pull | 🦄 Check for team change. The project did not change sine last time.|
 |🔴🟡🔵 |🔴🟡🟢 |  🔴🟡🟢 | git push | 🦄 Push her change|
 |🔴🟡 , 🔵⚠🟢 |🔴🟡🟢 | 🔴🟡🟢  | git pull | 🦨 Check for team change|
@@ -153,10 +171,13 @@ So if he choose her work, he can replace by:
 So what next ? How does 🦨 will fix the conflict ?
 |🦨 | 🦄 | 🛰 | CMD | Description|
 |:---: | :---: | :---: | :---: | :---:|
+| |  |  |  |  |
+| |  |  |  | **🦨 Will have to fix it** |
 |🔴🟡 , 🔵⚠🟢 |🔴🟡🟢 | 🔴🟡🟢  | git pull | 🦨 Check for team change|
 |🔴🟡 , 🔵 |🔴🟡🟢 | 🔴🟡🟢  || 🦨 Choose his color |
 |🔴🟡 , 🔵 |🔴🟡🟢 | 🔴🟡🟢  |git add .| 🦨 Add the modification to the next save/commit |
 |🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🟢  |git commit -m "Took 🔵 because reasons: ..."| 🦨 Save and explain in a short sentence why he use his work on the last save. To solve a conflict. |
+| |  |  |  | **It is fixed, time to push & communicate** |
 |🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🟢  |git pull | 🦨 Check for update | |
 |🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |git push | 🦨 Push the save on 🛰  |
 |🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |✉🦄 "We had a conflict I change the color based on the specification of the project. Contact me if that a problem." | 🦨 In case that important, he just notify 🦄 that he change a commun resource.   |
