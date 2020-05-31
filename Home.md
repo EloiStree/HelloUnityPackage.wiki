@@ -535,7 +535,75 @@ So I friendly invite you to go here for a more specific and advance guide:
 Please, finish this step-by-step first.
 
 ### What is a dependency ?
+
+If you design two kitchens for games. I suppose that you want to use some 🔨🔪 utensils. Should they be hardly linked to your chickent:
+- Yes, then you will only use them in this kitchen
+- No, then you will be able to use in all your projects.
+
+So that what we call a depenency, "kitchen" when to be dependent of "utensil".
+
 #### How to do one ?
+To do that, you can create two git projects and two package.json
+
+https://github.com/.../Kitchen.git  
+/package.json
+``` json
+{
+ "name":           "be.eloistree.kitchensforquest",                              
+  "displayName":    "Ready to use Kitchen for Quest",                        
+  "version":        "0.0.1",                         
+  "unity":          "2018.1",                        
+  "description":    "This package allow to use ready to use kitchen in your game for Oculus Quest",                         
+  "keywords":       ["Script","Tool"],                       
+  "dependencies":{ "be.eloistree.utensilsforquest":"0.0.1" },     
+  "relatedPackages":{  }, 
+  "author" : {
+        "name":"Eloi Stree",
+        "mail":"lovepatato@gmail.com",
+        "url":"https://youtu.be/5XRiGi1eofQ"
+    },    
+        "category": "Script"                   
+} 
+```
+https://github.com/.../Utensils.git  
+/package.json
+``` json
+{
+ "name":           "be.eloistree.utensilsforquest",                              
+  "displayName":    "Ready to use utensils for Quest",                        
+  "version":        "0.0.1",                         
+  "unity":          "2018.1",                        
+  "description":    "This package allow to use ready to use utensils in your game for Oculus Quest",                         
+  "keywords":       ["Script","Tool"],                       
+  "dependencies":{  },     
+  "relatedPackages":{  }, 
+  "author" : {
+        "name":"Eloi Stree",
+        "mail":"lovepatato@gmail.com",
+        "url":"https://youtu.be/5XRiGi1eofQ"
+    },    
+        "category": "Script"                   
+} 
+```
+Weird, ... How does the package know how to download one an other 🤔?  
+They don't. Unity has a server NPM where they register every package they offer to the community. If it is registered, your package will download automaticaly.
+
+If not on their server, you have to add in the manifest the `"com.country.appname":"gitlink.git"` like you did for "Jimmy Screamer FPS"
+
+- You can use `"com.unity.my-local-package": "file:/<external_path>/com.unity.my-local-package"` for local package on your computer. 
+- You can't use `"com.unity.my-local-package": "github..repo.git"` for git package on your computer. (Yet) Without additional work on (or future update of Unity).
+
+So for this demo, you should add your repo in the manifest.json :
+```
+"be.eloistree.kitchensforquest":"https://gitlab.com/eloistree/2020_05_31_kitchendemo.git",
+"be.eloistree.utensilsforquest":"https://gitlab.com/eloistree/2020_05_31_utensilsdemo.git",
+```
+More on the subject here:  
+[How to import recusrively package](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/23)
+
+## Recapitulation of the exercice in video
+[![Youtube Video](http://img.youtube.com/vi/vgIK5L8dNFc/maxresdefault.jpg)](https://youtu.be/vgIK5L8dNFc)
+
 
 # More complex topic:
 
@@ -641,7 +709,7 @@ I would like to finish this mini-tutorial on a movie sentence that I loved.
 
 ---------------------------
 # Honorable mention for this tutorial
-## Gource: Good demonstration of that
+## Gource: Good demonstration of the Git ultimate Power
 A good visualizater of that teamworks effect of git is Gource.  
 [![Youtube Video](http://img.youtube.com/vi/5iFnzr73XXk/maxresdefault.jpg)](https://youtu.be/5iFnzr73XXk)   
 [1991](https://youtu.be/5iFnzr73XXk) [5:50](https://youtu.be/5iFnzr73XXk?t=361) [13:30](https://youtu.be/5iFnzr73XXk?t=785) [33:30](https://youtu.be/5iFnzr73XXk?t=2022) [1:16:30](https://youtu.be/5iFnzr73XXk?t=4593) [2015](https://youtu.be/5iFnzr73XXk?t=6471)
