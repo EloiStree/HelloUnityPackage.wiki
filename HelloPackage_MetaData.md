@@ -66,15 +66,103 @@ At least it allows to hide the sample to the user until he request it for better
 
 
 
-### Documentation
-If you want, you can/should put some documentation in your project.
-Just by creating a folder (hidden or not) like this:
-- `Documentation~/be.eloistree.mypackagename.md`  
-- `Documentation~/home.md`
-- `Documentation~/...`
-Can be very useful if you want to help the user have documentation without internet connection.
+### Documentation  
+If you want, you can/should put some documentation in your project.  
+Just by creating a folder (hidden or not) like this:   
+- `Documentation~/be.eloistree.mypackagename.md`    
+- `Documentation~/home.md`  
+- `Documentation~/...`  
+Can be very useful if you want to help the user have documentation without internet connection.  
 
-PS: You can use sub-modules to split the git with the code and the git with the documentation.
+PS: You can use sub-modules to split the git with the code and the git with the documentation.   
 See [tips and tricks](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/wiki/HelloPackage_TipsAndTricks)
+
+### Quick files
+You can observer in the following image:
+- License,
+- ChangeLog,
+- Documentation
+
+![UnityManagerUI](https://docs.unity3d.com/uploads/Main/PackageManagerUI-DetailsPane.png)
+
+We saw that we can create a documenation.
+But what is License and change lo ?
+### License 
+Everything that you use on the web is licensed. 
+Created by someone that has all the right to set the license he want.
+- Do you share your work?
+- Do you allow other to make money on your work?
+- Do you allow other to modify your work?
+- Do you allow them to not credit you?
+
+You can hire a lawyer to write all the documentation of your license.    
+That don't protect you from people ignoring it...🤬   
+But that allow you to make a lawsuit if it is not respected 💲.    
+
+That how the WinRar business models works.  
+You can use unlimited license.  
+But for company, it is important to have license respected to avoid lawsuit, so they buy the product.
+While the users make the publicity of the product for free.  
+
+But I suppose you don't have the time and the money to hire a lawyer ⏰ ?
+That why some website are specilized in having license pattern to copy past the basic of your will.
+
+For example: https://creativecommons.org/choose/ 
+[![Creative Commons](https://image.slidesharecdn.com/20191020cccert3licenceanatomy-191021111612/95/anatomy-of-a-creative-commons-cc-licence-10-638.jpg?cb=1572617547)](https://creativecommons.org/choose/)  
+
+So in in your package, create at least at file `license.md` that has a link to a creative commons description.
+ 
+
+### ChangeLog
+
+Users that will use your package usually want to be keep updated on what you did recently when you push an update.
+They could look at the commit. But your repository could be private or the user could not be aware of what is git.
+
+So to keep your users updated, you should create a file name `changelog.md` in your package.
+And try to keep it updated for the community.
+
+
+That look like this inside:
+``` md
+# Change Log: New on "I love Patato" package
+Find here the news on the Patato package that allows you to spawn Patato.
+
+## 1.0.0 - 2020-05-31
+### I love Patato Spawner Official V 1.0.0
+- We tested the package a lot's it is release ready. 
+- Please enjoy our Patato spawner
+
+## 0.1.0 - 2020-05-30
+### Nice we are almost ready
+- We clean the project it is working well but it is not finish.
+- We optimise the patato spawner with a pool
+
+## 0.0.1 - 2020-05-27
+### First version of the spawner
+- you can now spawn low poly patato
+- you can destroy the patatos in the scene
+
+## 0.0.1 - 2020-05-27
+### Project Init
+- add license
+- add changelog
+- add readme
+- add some basic assets
+```
+
+
+
+### Versioning
+
+> Humm... In several place in the doc there is some version field V0.0.0 🧐, How does it works ? 
+ 
+You can read about that here for Unity:   
+https://docs.unity3d.com/Manual/upm-semver.html
+
+It usually means: V M.m.p  
+- M Major change occurred, the package changed heavily
+- m minor change occurred, almost the same package that before but we change some stuffs
+- p patch change occurred, we fixed some bug and change some code but that should not affect your project.
+
 
 
