@@ -31,7 +31,8 @@ All that without having to talk to them 😎!
 
 [![Linus Talk about git Creation](http://img.youtube.com/vi/o8NPllzkFhE/maxresdefault.jpg)](https://youtu.be/o8NPllzkFhE?t=433)           
 
-[Linus Torvalds: Linux, Opensource & Git](https://youtu.be/o8NPllzkFhE?t=433)  - [#GoodJokeHere](https://youtu.be/o8NPllzkFhE?t=541)  
+[Linus Torvalds: Linux, Opensource & Git](https://youtu.be/o8NPllzkFhE?t=433)  
+["So really, Git kind of arose almost as an unintended consequence of your desire not to have to work with too many people.", Linus:"Absolutely, Yes! 😎" #Epic](https://youtu.be/o8NPllzkFhE?t=541)  
 
 
 
