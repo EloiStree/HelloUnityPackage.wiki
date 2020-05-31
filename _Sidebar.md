@@ -19,4 +19,5 @@
 ## Eloi Toolbox
 - [My toolbox](https://eloistree.page.link/toolbox)
 - [My Facilitator](https://gist.github.com/EloiStree/27951f13eec1f45b0130d720d0f1f1bb)
-<script src="https://gist.github.com/EloiStree/27951f13eec1f45b0130d720d0f1f1bb.js"></script>
+  - [Git Utility](https://github.com/EloiStree/2019_07_21_QuickGitUtility)
+  - [Git Facilitator](https://github.com/EloiStree/2019_07_21_UnityPackageFacilitator)
