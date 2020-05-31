@@ -70,7 +70,7 @@ But when you will, git will be there for you.
 ### Don't hesitate to abuse of git in your life
 
 For example, this workshop and every workshops I worked on use git.
-- Meaning that you can acces to the current version on GitHub but also to the archive of it with a `git clone` and a `git reset` commands.
+- Meaning that you can access to the current version on GitHub but also to the archive of it with a `git clone` and a `git reset` commands.
 - I can easily review it with my friend, Vincent, who helped on it since his home.
 - I can change some of the page from my phone when I see a small change to do.
 - ...
@@ -142,6 +142,7 @@ But that basically all you need to know as a new user:
 -  `git commit -m "Description"` to make a back-up point in your computer with description of what you did since last time. (🚨Don't be lazy)
 -  `git pull` to download what you team did (🚨 Be sure to commit first)
 -  `git push` to push what you did.
+-  `git status` to display in console information.
   
 If your team don't work on the same files. That all you need to know...   
 But it will happens. So you have to learn about **Conflict**  
@@ -172,7 +173,7 @@ What would happens if
 |🔴🟡🔵 | 🔴🟡🟢 | 🔴🟡⚫  |Commit|git commit -a -m "..."  |🦨 Save black as blue
 | |  |  |  |  |
 | |  |  |  | **The conflict is created who will carry the blame?** |
-|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡⚫  |Pull| git pull | 🦄 Check for team change. The project did not change sine last time.|
+|🔴🟡🔵 |🔴🟡🟢 | 🔴🟡⚫  |Pull| git pull | 🦄 Check for team change. The project did not change since last time.|
 |🔴🟡🔵 |🔴🟡🟢 |  🔴🟡🟢 |Push| git push | 🦄 Push her change|
 |🔴🟡 , 🔵⚠🟢 |🔴🟡🟢 | 🔴🟡🟢  |Pull| git pull | 🦨 Check for team change|
 
@@ -203,7 +204,7 @@ So if he choose his work, he can replace by:
 So if he choose her work, he can replace by:
 ```
 //Some file lines in front
-🔴🟠🟢
+🔴🟡🟢
 //Some file lines in behind
 ```
 So what next ? How does 🦨 will fix the conflict ?
@@ -222,8 +223,7 @@ So what next ? How does 🦨 will fix the conflict ?
 |🔴🟡🔵 |🔴🟡🟢 | 🔴🟡🔵  |Fetch|🛰 Log 👀🦄  | 🦄 Did not check here mail, but she see that 🦨 push a modification on the server log.   |
 |🔴🟡🔵 |🔴🟡🔵 | 🔴🟡🔵  |Pull| git pull | 🦄 Code is stable. And she agrees. So she decide to take the update.  |
 
-So now the project is not the same anymore! It changed.
-Let's warn the team of that.
+
 
 #### Machine conflict(s)
 
@@ -413,15 +413,15 @@ What? How? Why 😑!?
 >  #Nice  
 > That call NPM but for the sake of simplicity I will pass on that one for the rest of the tutorial.
 
-#### Create your own one pieceto-piece
+#### Create your own one piece-to-piece
 ##### Declare yourself
 You installed git earlier. But Git still don't know who you are.
 Would be a shame to not present yourself:
-1. Pres Window + R > Type cmd and validate
+1. Press Window + R > Type cmd and validate
 2. Set your name `git config --global user.name “lastname firstname”
 `
 3. Set your mail `git config --global user.email “yourgithubmail”`
-4. Later on the workshop, the fist time you are going to push to the server, Git is going to ask you your GitHub password to confirm that it is you. Us your mail.
+4. Later on the workshop, the first time you are going to push to the server, Git is going to ask you your GitHub password to confirm that it is you. Us your mail.
 5. If it you have problem with logging you need to do a task a bit unusual. [#TheCredentialIssue](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/22)
 
 
@@ -502,11 +502,11 @@ You can find more information on this file here:
 
 
 
-## if you don't plan to code you are almost done
+## if you don't plan to code, you are almost done
 
 Now that you have define a git in your quarantine project and define a package.json to describe the content of it.   
 You just need to put some contents in it.
-Have fun with that task. Be creatif.
+Have fun with that task. Be creative.
 
 You can add: Texture, material, 3D models, Sound ... The usual assets.
 
@@ -584,7 +584,7 @@ The concept of the black box is to have a tool where you can only:
 It makes life easier for everybody.
 - People outside don't need to know what is inside.
 - The creator of the blackbox don't need to know how the box is used at the end.
-- Is the blackbox don't do the job is is easy to identify
+- If the blackbox don't do the job is is easy to identify
 
 It is very similar to electonic component:
 ![Electronic component](https://mlceurope.com/images/news/world-of-electronic-components.png)  
@@ -606,7 +606,7 @@ It is so easy to see and to fix. And that 60% of a project.
 Oouuhh boy, no.   
 
 There is so many topic to see and to study from here.
-But at least now you know a bit better understanding of the basic to use the package manager as a toolbox killing machine.
+But at least now you  have a better understanding of the basic to use the package manager as a toolbox killing machine.
 
 What to you need to know in the more advance topic:
 - How to create a documentation folder ?
@@ -615,6 +615,7 @@ What to you need to know in the more advance topic:
 - How to name a version ?
 - How to use branch with Git to manage "production" and "in development" version ?
 - How to publish my tool on the store when it is ready ?
+- How to do complexe depenencies ?
 - ...
 
 
@@ -639,19 +640,15 @@ I would like to finish this mini-tutorial on a movie sentence that I loved.
 ---------------------------
 
 ---------------------------
-# Draft
-#### Gource: Good demonstration of that
+# Honorable mention for this tutorial
+## Gource: Good demonstration of that
 A good visualizater of that teamworks effect of git is Gource.  
 [![Youtube Video](http://img.youtube.com/vi/5iFnzr73XXk/maxresdefault.jpg)](https://youtu.be/5iFnzr73XXk)   
 [1991](https://youtu.be/5iFnzr73XXk) [5:50](https://youtu.be/5iFnzr73XXk?t=361) [13:30](https://youtu.be/5iFnzr73XXk?t=785) [33:30](https://youtu.be/5iFnzr73XXk?t=2022) [1:16:30](https://youtu.be/5iFnzr73XXk?t=4593) [2015](https://youtu.be/5iFnzr73XXk?t=6471)
 - Gource:   [Minecraft](https://youtu.be/zRjTyRly5WA?t=77) - [PHP](https://www.youtube.com/watch?v=pYjs4DSxgbU) - [Blender](https://youtu.be/FS9fHj-i4Z8?t=1) - [GitCoin](https://youtu.be/DjYbsq3FXfM)  
 [Want to creat your own ? ](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/21)
 
-
---------------------------
-# Draft
-
-
+## The geek curve
 
 ![Geek curve](https://camo.githubusercontent.com/90fbcf5e063861e731577242bbeac6ecd038bff9/687474703a2f2f7777772e6a6f75726e616c64756765656b2e636f6d2f66696c65732f323031322f30312f6765656b732d76732d6e6f6e6765656b732d726570657469746976652d7461736b732e706e67)
 
