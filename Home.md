@@ -43,6 +43,11 @@ You will see that Git is a bit like Dropbox and Google Drive except that you hav
 
 You have a local version that is on your computer(s) and a online version store on the provider you want.   
 
+Both have also the complet history of your project: Who did what and when.  
+Meaning that you can alway come back in time on a stable version. Very easily.
+
+ You can't break a project of a team that use Git.
+
 <img src="https://www.mememaker.net/api/bucket?path=static/img/memes/full/2020/May/30/12/add-commit-pull-push-9622.png" alt="-"  width ="400"   />
 
 - So in case you computer broke. Use the backup of your provider
@@ -60,6 +65,33 @@ But when you will, git will be there for you.
 
 
 ![Workflow](https://nvie.com/img/git-model@2x.png)
+
+
+### Don't hesitate to abuse of git in your life
+
+For example, this workshop and every workshops I worked on use git.
+- Meaning that you can acces to the current version on GitHub but also to the archive of it with a `git clone` and a `git reset` commands.
+- I can easily review it with my friend, Vincent, who helped on it since his home.
+- I can change some of the page from my phone when I see a small change to do.
+- ...
+
+#### One of my best use of git
+I know that normal people cut life & work.   
+I don't. Because I love coding too much.    
+So... here is how I use Git.
+
+|🏠 | 🚆 |  🏢 | 
+|:---: | :---: | :---: 
+| Code on my gaming computer||| 
+| Push | Pull || 
+| | Work on my laptop with no internet || 
+| | Use 4G to push the last work || 
+| | Push | Pull| 
+| | | Code on the office computer|
+| | Pull| Push| 
+| | Work on the laptop|| 
+|  Pull| Push||
+|  Work on my gaming computer|||
 
 
 #### Ok but how does git work ?
@@ -300,14 +332,16 @@ I will use SourceTree with developers & GitHub with artists. As am teaching main
 #### 🖥 Server / 🛰 Provider
 You have to know that a Git is an appliction running on a computer and with a connection to the outside world. So if you don't us a provider, you have to install a website, configure it and pay for every files transfert and requests to it.
 
-So... you will have to find one provider to sell your soul to.
+So... you will have to find one provider to sell your soul to.  
+
 |Provider | Comment |
-|:---: | :---: | :---: | :---: | :---:|
-|[GitHub](https://github.com/) | Main provider by bought by Microsft | l1c2 | l1c3 | l1c4|
-|[GitLab](https://gitlab.com/) | Good but messy 
-|[BitBucket](https://bitbucket.org/) |  Sell your soul to Atlassian
-|[Azure Repos](https://azure.microsoft.com/en-us/services/devops/repos/)| Sell your soul to Microsoft pricing 
-|... | Lot's of alternative 
+|:---: | :---: | 
+|[GitHub](https://github.com/) | Main provider by bought by Microsft |
+|[GitLab](https://gitlab.com/) | Good but messy |
+|[BitBucket](https://bitbucket.org/) |  Sell your soul to Atlassian|
+|[Azure Repos](https://azure.microsoft.com/en-us/services/devops/repos/)| Sell your soul to Microsoft pricing |
+|... | Lot's of alternative |
+
 Wich one to choose is a long discussion with lot's of **for/against**.  
 
 Remember in this life, nothing is free.  
@@ -419,20 +453,193 @@ It is a git comment that allows you to say to your computer: this code online, c
 So now if you go back to your Unity project, you should have a new folder with the name of your respository.
 
 
-##### Create Package.json
+##### Create a Package.json
 1. Go in Project\Assets\YouRepo that you clone in the step before.
-2. Copy past the following code:
+2. Copy past the following code in a new file that you name `package.json`:
+``` json
+{                                                                                
+  "name":           "country.company.heymyfriendyoulikepatato",                              
+  "displayName":    "Hey My Friend You Like Patato",                        
+  "version":        "0.0.1",                         
+  "unity":          "2018.1",                        
+  "description":    "Hey my friend, do you like Patato ? https://youtu.be/hJgQCbRsq-I",                         
+  "keywords":       ["Script","Tool"],                       
+  "dependencies":{  },     
+  "relatedPackages":{
+        "ca.teteaclaques.williwaller2016": "0.0.1"
+  }, 
+  "author" : {
+        "name":"Vodka French Fries",
+        "mail":"lovepatato@gmail.com",
+        "url":"https://youtu.be/5XRiGi1eofQ"
+    },    
+        "category": "Script"                   
+} 
+
 ```
+What was that.. JSON stuff.. 🧐?  
+JSON is a meta language, that allow to humain to store in a format some information for the machines that developers will code for you.
+
+So here is a non exhaustive list of what you need to give as information.
+| Tag | What write in it|
+|:---: | :---:|
+|name | What is the unique id of the tool *country.company.yourtoolname* |
+|displayname | What name is displayed for human|
+|version | What is the version of your tool *major.minor.buildchange*|
+|unity | What min version of unity is required|
+|description | What does the tool do. Or have.|
+|keywords | What keywords to use on the asset store to define this tool|
+|dependencies | What package are required for this tool|
+|relatedpackages | What package are related but not needed for to this tool|
+|author,name | What is your name|
+|author,mail | How to contact you ?|
+|author,url | How to know about you ? |
+|category | What topic of the asset store should it be categorised|
 
 
-```
 You can find more information on this file here:   
 ["what is the full format of package.json possibility ?"](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/7)
 
 
 
+## if you don't plan to code you are almost done
+
+Now that you have define a git in your quarantine project and define a package.json to describe the content of it.   
+You just need to put some contents in it.
+Have fun with that task. Be creatif.
+
+You can add: Texture, material, 3D models, Sound ... The usual assets.
+
+When you are ready and want to push your work to the team or people using your tool.     
+
+![It simple Add, Commit, Pull, Push.](https://i.imgflip.com/43fhy8.jpg)  
+1. Go in Asset\YourRepository
+2. Copy the full path of the folder
+3. Window + R > type cmd 
+4. Type: cd "FullPathOfTheFolder"
+5. Type: git add .
+6. Type: git commit -m "What you add since last time"
+7. Type: git pull
+8. Type: git push
+
+To share it, you just need to send this line:
+- In 2018 & 2019: "com.company.toolname":"https://...yourgitrepolink.git"
+  - The user just need to past it in the manifest
+- In 2020+: Just share the "https://...yourgitrepolink.git"
+  - Past it in: Unity > "Window" > "Package Manager" > '+' > "Add package from git url..."
+
+### And what if I am a developer and need code in the package
+Then this tutorial will become fastly complex.  
+So I friendly invite you to go here for a more specific and advance guide:   
+[Hello Package: Advance guide for developers](HelloPackage_AdvanceForDevelopers)  
+Please, finish this step-by-step first.
+
+### What is a dependency ?
+#### How to do one ?
+
+# More complex topic:
+
+## If I can tip you for your projects
+### Use the quarantine strategy
+
+Unity project quicly become messy.  
+Ask to extract a small part of the code or an asset...   
+
+![Pick up stick game](https://upload.wikimedia.org/wikipedia/commons/e/e4/Jeu_de_mikado.jpg)    
+
+The following discussion will look like this:  
+**"I can but I need to do that, that and that... And that. But I can...If you really really ask me. I could. Maybe... but please don't ask me to do that."**
+
+It is very hard in a classic game to not dilute your codes and assets.
+More the time pass, more it dilutes, fuses... Stick together.
+
+
+**So what do I do to avoid that ?**
+
+_In resume, I stopped to do a project from which I extract tools for my toolbox.  
+I code the tools that I require in the project to be used that I store in my toolbox._
+
+
+1. I create a quarantine project where I work on 1-2 packages maximum at the same time.
+2. I create a group quarantine project where I work to check that 2-4 packages communicate well together.
+3. If I see that the packages are well split by a "China Wall" and are stable I push them to the main project to be used.
+
+> 
+That not a perfect solution...  
+But since I work like this my toolbox grow at a unbelivable speed.  
+And the construction of project is just a lego kid game.  
+https://eloistree.page.link/toolbox
+
+
+
+### Use the black box strategy
+![Black Box Image](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS1bpSpkYDBkKRS4EtghbJSrM_VmCshLFe5_CKOmxLuyUnsYtav&usqp=CAU)
+
+The concept of the black box is to have a tool where you can only:
+- enter input in specific format
+- received predicatable output 
+- You don't have access to it, but that well documented on what the box do.
+
+
+It makes life easier for everybody.
+- People outside don't need to know what is inside.
+- The creator of the blackbox don't need to know how the box is used at the end.
+- Is the blackbox don't do the job is is easy to identify
+
+It is very similar to electonic component:
+![Electronic component](https://mlceurope.com/images/news/world-of-electronic-components.png)  
+- Every component are simple and have only one purpose.
+- If it is broken it is easy to identify and/or to replace.
+- If you broke it, reading the doc usually help you to know why.
+- As the component do one and only one thing
+   - The creator have more time to spend on testing 
+   - The creator have more time to spend on the documentation
+   - The creator can easily identify bugs and fix them.
+   - The component will not have "side effect" that are not in the documentation.
+
+When a capacitor, a resistor or a led is not working in project.
+It is so easy to see and to fix. And that 60% of a project.
+
+
+
+## We are down the page... Is it the end ?
+Oouuhh boy, no.   
+
+There is so many topic to see and to study from here.
+But at least now you know a bit better understanding of the basic to use the package manager as a toolbox killing machine.
+
+What to you need to know in the more advance topic:
+- How to create a documentation folder ?
+- How to create a sample folder ?
+- What is a change log ?
+- How to name a version ?
+- How to use branch with Git to manage "production" and "in development" version ?
+- How to publish my tool on the store when it is ready ?
+- ...
+
+
+
+I would like to finish this mini-tutorial on a movie sentence that I loved.
+![ToolBox You fool](https://camo.githubusercontent.com/cdd54079ff0eb31235e0a1836db838404a17131f/687474703a2f2f73656e7365736f6663696e656d612e636f6d2f6173736574732f75706c6f6164732f323031342f30362f6772616e5f746f72696e6f5f312e6a7067)
+- "Every tools in here have a purpose, every thing have a job to do. Only used if necessary."
+  - Yeah but I can't affort all this stuffs. 
+  - Well... I guess even a bonehead like you could understand... that a man acquires those tools over a periode of 50 years."
+
+
+
+**Good luck may the code be with you.**
+
+
+-----------------------------
+# The end
+
+![Potato end](https://www.alimentarium.org/en/system/files/thumbnails/image/AL027-01_pomme_de_terre_0.jpg)
+
 
 ---------------------------
+
+---------------------------
+# Draft
 #### Gource: Good demonstration of that
 A good visualizater of that teamworks effect of git is Gource.  
 [![Youtube Video](http://img.youtube.com/vi/5iFnzr73XXk/maxresdefault.jpg)](https://youtu.be/5iFnzr73XXk)   
@@ -441,15 +648,10 @@ A good visualizater of that teamworks effect of git is Gource.
 [Want to creat your own ? ](https://github.com/EloiStree/2019_01_30_HelloUnityPackageToolbox/issues/21)
 
 
-
--------------------------
-# Vincent feedback
-- un peu trop charger
-- un peu long 
-- resort pas assez bien niveau de push
 --------------------------
 # Draft
 
-![ToolBox You fool](https://camo.githubusercontent.com/cdd54079ff0eb31235e0a1836db838404a17131f/687474703a2f2f73656e7365736f6663696e656d612e636f6d2f6173736574732f75706c6f6164732f323031342f30362f6772616e5f746f72696e6f5f312e6a7067)
+
 
 ![Geek curve](https://camo.githubusercontent.com/90fbcf5e063861e731577242bbeac6ecd038bff9/687474703a2f2f7777772e6a6f75726e616c64756765656b2e636f6d2f66696c65732f323031322f30312f6765656b732d76732d6e6f6e6765656b732d726570657469746976652d7461736b732e706e67)
+
