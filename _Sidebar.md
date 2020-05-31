@@ -2,6 +2,7 @@
 - [Git & Basic](home)
 - [Meta Data](HelloPackage_MetaData)
 - [Developers](HelloPackage_AdvanceForDevelopers)
+- [Tips & Tricks](HelloPackage_TipsAndTricks)
 
 ## Repo
 - Code Example:
