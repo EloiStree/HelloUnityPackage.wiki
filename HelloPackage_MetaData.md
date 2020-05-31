@@ -165,4 +165,6 @@ It usually means: V M.m.p
 - p patch change occurred, we fixed some bug and change some code but that should not affect your project.
 
 
-
+----------------------------
+# Hope, the mini-tutorial helps you
+Feel free to tag me on [Discord](https://eloistree.page.link/discord), if you want to help me or request some doc change.
