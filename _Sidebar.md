@@ -3,6 +3,7 @@
 - [Meta Data](HelloPackage_MetaData)
 - [Developers](HelloPackage_AdvanceForDevelopers)
 - [Tips & Tricks](HelloPackage_TipsAndTricks)
+- [Git Main Commands](HelloPackage_GitCommands)
 
 ## Repo
 - Code Example:
