@@ -1,3 +1,5 @@
+
+
 ## Branch tag and commit target
 In your manifest.json
 You can use the #Value to define that you want to use a package at a specific point of the git project state.
@@ -28,3 +30,8 @@ Now you need to use the following command:
 `git clone --recurse-submodules -j8 yourPackageUrl.git` to clone with the submodules
 or `git submodule update --init --recursive` to update not cloned submodules
 
+
+## FAQ and Bugs
+- Package.json Namepace don't allow upper case and numbers in 2018.
+-
+- 
