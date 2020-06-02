@@ -32,6 +32,6 @@ or `git submodule update --init --recursive` to update not cloned submodules
 
 
 ## FAQ and Bugs
-- Package.json Namepace don't allow upper case and numbers in 2018.
--
+- Package.json Namespace don't allow upper case and numbers in 2018.
+- Don't use the "SampleScene" as based of your package to avoid having same asset meta as other in the project.
 - 
