@@ -1,8 +1,8 @@
 ## Tutorial
 - [Git & Basic](home)
 - [Meta Data](HelloPackage_MetaData)
-- [Developers](HelloPackage_AdvanceForDevelopers)
-  - [Advance](HelloPackage_AdvanceDev)
+- [Developers](HelloPackage_DeveloperFiles)
+  - [Advance](HelloPackage_AdvanceDevGuide)
 - [Tips & Tricks](HelloPackage_TipsAndTricks)
 - [Git Main Commands](HelloPackage_GitCommands)
 
