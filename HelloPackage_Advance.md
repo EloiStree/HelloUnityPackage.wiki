@@ -1,13 +1,15 @@
 # The big lines
 This tutorial is for programmer that want to know how to make a core package that is demonstrated in a second package.
-- The core package has only the necessary code.   
-- The demo package has unnecessary script and assets (texture, mesh, music...)  
+- The core package has only the necessary code, meta files, a minimum of assets.  
+- The demo package has unnecessary script and plenty of assets: texture, mesh, music...  
 
 As I build this tutorial around a workshop call "Magic Doors".  
 In the context, you can reference to a room pattern to put in highlight your demo scene.  
+  
+   
 If you do, you can fork the ["The Magic Doors"](https://github.com/EloiStree/2020_05_28_TheMagicDoors) project and build a endless portfolio of your tools. _(A tutorial more precise about that will be crafted later when the project is more stable)_.  
   
-Ok, let's go.  
+Ok, let's code that.  
 
 
 # The developer way
