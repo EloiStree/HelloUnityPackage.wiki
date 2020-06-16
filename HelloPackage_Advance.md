@@ -11,7 +11,7 @@ As I build this tutorial around a workshop call "Magic Doors".
 In the context, you can reference to a room pattern to put in highlight your demo scene.  
   
    
-If you do, you can fork the ["The Magic Doors"](https://github.com/EloiStree/2020_05_28_TheMagicDoors) project and build a endless portfolio of your tools. _(A tutorial more precise about that will be crafted later when the project is more stable)_.  
+If you do it, you can fork the ["The Magic Doors"](https://github.com/EloiStree/2020_05_28_TheMagicDoors) project and build a endless portfolio of your tools. _(A tutorial more precise about that will be crafted later when the project is more stable)_.  
   
 Ok, let's code that.  
 
