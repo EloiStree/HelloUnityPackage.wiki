@@ -1,4 +1,3 @@
-Choose a subject here: #62 
 # The big lines
 ## Create a core toolbox in a quarantine project 
 0. Create a Quarantine project
@@ -33,8 +32,6 @@ Choose a subject here: #62
 ## Share it. 
 When you want to share the project, Share the core project if the guy know who to use your code.
 And the share project plus the demo git links if the guy want an use example.
-
-
 
 
 ------------------------------
