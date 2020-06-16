@@ -45,7 +45,7 @@ Check a short video of how to do it here:
 [![Youtube Video](http://img.youtube.com/vi/vgIK5L8dNFc/maxresdefault.jpg)](https://youtu.be/vgIK5L8dNFc)
 
 
-## The developer way
+# The developer way
 ### Links:
 - [Magic Doors Room Patterns](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern)
 - [Magic Doors full project](https://github.com/EloiStree/2020_05_28_TheMagicDoors)
