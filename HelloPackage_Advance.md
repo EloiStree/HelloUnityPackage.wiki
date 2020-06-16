@@ -3,6 +3,10 @@ This tutorial is for programmer that want to know how to make a core package tha
 - The core package has only the necessary code, meta files, a minimum of assets.  
 - The demo package has unnecessary script and plenty of assets: texture, mesh, music...  
 
+If you did not do the basic tutorial. Stop here !  
+[Hello Pacakage New user tutorial](https://eloistree.page.link/hellopackage)
+
+
 As I build this tutorial around a workshop call "Magic Doors".  
 In the context, you can reference to a room pattern to put in highlight your demo scene.  
   
@@ -17,7 +21,6 @@ Ok, let's code that.
 - [Magic Doors Room Patterns](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern)
 - [Magic Doors full project](https://github.com/EloiStree/2020_05_28_TheMagicDoors)
   - [Magic Doors Core/Loader](https://gitlab.com/eloistree/2020_05_28_MagicDoorsCore.git)
-- [Hello Pacakage Tutorial/info](https://eloistree.page.link/hellopackage)
 - Demo 
   - Radio: 
     - [be.eloistree.radiocomments](https://github.com/EloiStree/2020_06_16_RadioComments.git)
