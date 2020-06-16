@@ -1,6 +1,6 @@
 # The big lines
 This tutorial is a demo of how create a package demo that show an example of a package "radio comments".
-Then adapt the package demo to be fitting the formation of Magic Door Pattern that allows to use the package in room portfolio.
+Then adapt the package demo to be fitting the formation of Magic Door Pattern that allows to use the package in room portfolio generic project.
 
 ## Create a core toolbox in a quarantine project 
 0. Create a Quarantine project
