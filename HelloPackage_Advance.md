@@ -4,7 +4,7 @@ This tutorial is for programmer that want to know how to make a core package tha
 - The demo package has unnecessary script and plenty of assets: texture, mesh, music...  
 
 If you did not do the basic tutorial. Stop here !  
-[Hello Pacakage New user tutorial](https://eloistree.page.link/hellopackage)
+[Hello Pacakage new user tutorial](https://eloistree.page.link/hellopackage)
 
 
 As I build this tutorial around a workshop call "Magic Doors".  
