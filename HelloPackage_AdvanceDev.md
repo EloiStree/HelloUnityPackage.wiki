@@ -7,7 +7,7 @@ This tutorial is for programmer that want to know how to make a core package tha
 - The core package has only the necessary code, meta files, a minimum of assets.  
 - The demo package has unnecessary script and plenty of assets: texture, mesh, music...  
 
-🚨 If you did not do the basic tutorial. Stop here !  
+ If you did not do the basic tutorial. Stop here 🚨!  
 [Hello Pacakage new user tutorial](https://eloistree.page.link/hellopackage)
 
 
