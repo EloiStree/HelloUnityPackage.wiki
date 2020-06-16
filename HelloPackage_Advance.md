@@ -9,10 +9,14 @@ Then adapt the package demo to be fitting the formation of Magic Door Pattern th
   - [Magic Doors Core/Loader](https://gitlab.com/eloistree/2020_05_28_MagicDoorsCore.git)
 - [Hello Pacakage Tutorial/info](https://eloistree.page.link/hellopackage)
 - Demo 
- - Radio: [be.eloistree.radiocomments](https://github.com/EloiStree/2020_06_16_RadioComments.git) | [be.eloistree.radiocommentsdemo]
-(https://github.com/EloiStree/2020_06_16_RadioCommentsRoomDemo.git) | [be.eloistree.magicdoorsroompattern](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git)   
- - Laser: [be.eloistree.justlasers](https://gitlab.com/eloistree/2019_01_23_justlasers) | [be.eloistree.roomlasersdemo]
-(https://github.com/EloiStree/2020_06_15_EloiMagicDoorJustLasersDemo) | [be.eloistree.magicdoorsroompattern](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git)   
+ - Radio: 
+    - [be.eloistree.radiocomments](https://github.com/EloiStree/2020_06_16_RadioComments.git)
+    - [be.eloistree.radiocommentsdemo](https://github.com/EloiStree/2020_06_16_RadioCommentsRoomDemo.git) 
+    - [be.eloistree.magicdoorsroompattern](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git)   
+ - Laser: 
+    - [be.eloistree.justlasers](https://gitlab.com/eloistree/2019_01_23_justlasers)
+    - [be.eloistree.roomlasersdemo](https://github.com/EloiStree/2020_06_15_EloiMagicDoorJustLasersDemo) 
+    - [be.eloistree.magicdoorsroompattern](https://github.com/EloiStree/2020_05_28_MagicDoorsRoomPattern.git)   
 
 
 Add this to your manifest to test the demo:  
