@@ -12,7 +12,7 @@ For this tutorial, I will take two of my tools that I use in my daily life.
 They are not the best example of clean project. But they are a good representation of complexe project with several assemblies. And can easily, become a good example later in the year.
 
 ## Let's start
-![Basic Structure](https://user-images.githubusercontent.com/20149493/83360170-85d93480-a37f-11ea-86e6-e5383ae1b9b8.png)
+![Basic Structure](https://user-images.githubusercontent.com/20149493/83360170-85d93480-a37f-11ea-86e6-e5383ae1b9b8.png)   
 As you can see my project is composed of four git and two packages.
 - https://github.com/EloiStree/2019_07_21_QuickGitUtility
   - https://github.com/EloiStree/2019_07_21_QuickGitUtility.wiki.git
