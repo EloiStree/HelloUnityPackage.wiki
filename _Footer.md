@@ -3,4 +3,4 @@ Hésitez pas à m’offrir un ☕ ou une 🍺 en remerciement.
 
 I put all my heart in those open and free online workshop.  
 Feel free to offert me a ☕ or a 🍺 to thank me.  
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1E21QCY5)
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://en.tipeee.com/eloistree)
